@@ -202,7 +202,7 @@ def fetch_and_store():
                 data["count"],
                 0,  # lightwalletd count filled separately from Nodus API
                 json.dumps(data["clients"]),
-                json.dumps(sorted(data["countries"])),
+                json.dumps(sorted(c for c in data["countries"] if c)),
             ),
         )
 
